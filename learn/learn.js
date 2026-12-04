@@ -265,7 +265,7 @@
   var VID = {}, VID_LOADED = false;
   function loadVideos(then) {
     if (VID_LOADED) { if (then) then(); return; }
-    fetch('../data/math/video_links.json').then(function (r) {
+    fetch('../data/math/video_links.json?v=math-rjb-1').then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     }).then(function (j) { VID = j || {}; VID_LOADED = true; if (then) then(); })
