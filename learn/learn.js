@@ -272,6 +272,28 @@
       .catch(function () { VID_LOADED = true; if (then) then(); });
   }
 
+  var ENG_VIDEOS = {}, ENG_VIDEO_REQUEST;
+  function loadEnglishVideos(then) {
+    if (!ENG_VIDEO_REQUEST) {
+      ENG_VIDEO_REQUEST = fetch('../data/english/video_links.json?v=1').then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      }).then(function (data) { ENG_VIDEOS = data || {}; })
+        .catch(function () { ENG_VIDEO_REQUEST = null; });
+    }
+    ENG_VIDEO_REQUEST.then(then);
+  }
+
+  function renderEnglishVideos(topicId) {
+    var entry = ENG_VIDEOS[topicId];
+    if (!entry || !entry.videos || !entry.videos.length) return '';
+    return '<div class="vidbox"><b>视频讲解</b>' + entry.videos.map(function (v) {
+      return '<p><a href="' + esc(v.url) + '" target="_blank" rel="noopener">'
+        + esc(v.video || '在夸克网盘观看') + '</a>'
+        + (v.code ? ' · 提取码 <code>' + esc(v.code) + '</code>' : '') + '</p>';
+    }).join('') + '</div>';
+  }
+
   // ---- 课标映射（懒加载某学科 topics.json，只取已挂标的点）----
   var STD = {}, STD_DIR = '', STD_LOADED = false;
   function loadStandards(dir, then) {
@@ -337,6 +359,7 @@
       + (v.code ? ' · 提取码 <code>' + esc(v.code) + '</code>' : '')
       + (v.video ? '<br><span class="vfile">' + esc(v.video) + '</span>' : '')
       + '</p></div>') : '';
+    if (BOOK.meta.subject === 'english') vidHtml = renderEnglishVideos(topicId);
     var stds = STD[topicId] || [];
     var stdHtml = '<div class="stdbox">'
       + '<b>课标对应（' + esc(stdLabel(BOOK.dir)) + '）</b>'
@@ -388,7 +411,12 @@
       (data.lessons || []).forEach(function (L) { md[L.topicId] = L.markdown || ''; });
       BOOK = { book: book, lessons: b.lessons, md: md, meta: b, dir: (b.path || '').split('/')[1] };
       loadStandards(BOOK.dir, function () { renderList(); });
-      loadVideos(function () { if (cur) open(cur); });
+      if (b.subject === 'english') {
+        var englishBook = BOOK;
+        loadEnglishVideos(function () { if (BOOK === englishBook && cur) open(cur); });
+      } else {
+        loadVideos(function () { if (cur) open(cur); });
+      }
       fillUnits(book);
       renderList();
       if (then) then();
