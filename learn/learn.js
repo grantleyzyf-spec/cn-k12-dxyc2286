@@ -272,22 +272,24 @@
       .catch(function () { VID_LOADED = true; if (then) then(); });
   }
 
-  var ENG_VIDEOS = {}, ENG_VIDEO_REQUEST;
-  function loadEnglishVideos(then) {
-    if (!ENG_VIDEO_REQUEST) {
-      ENG_VIDEO_REQUEST = fetch('../data/english/video_links.json?v=1').then(function (r) {
+  var SUBJECT_VIDEOS = {}, SUBJECT_VIDEO_REQUESTS = {};
+  function loadSubjectVideos(subject, then) {
+    if (!SUBJECT_VIDEO_REQUESTS[subject]) {
+      var version = subject === 'chinese' ? '?v=hs61' : '?v=1';
+      SUBJECT_VIDEO_REQUESTS[subject] = fetch('../data/' + subject + '/video_links.json' + version).then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return r.json();
-      }).then(function (data) { ENG_VIDEOS = data || {}; })
-        .catch(function () { ENG_VIDEO_REQUEST = null; });
+      }).then(function (data) { SUBJECT_VIDEOS[subject] = data || {}; })
+        .catch(function () { delete SUBJECT_VIDEO_REQUESTS[subject]; });
     }
-    ENG_VIDEO_REQUEST.then(then);
+    SUBJECT_VIDEO_REQUESTS[subject].then(then);
   }
 
-  function renderEnglishVideos(topicId) {
-    var entry = ENG_VIDEOS[topicId];
-    if (!entry || !entry.videos || !entry.videos.length) return '';
-    return '<div class="vidbox"><b>视频讲解</b>' + entry.videos.map(function (v) {
+  function renderSubjectVideos(subject, topicId) {
+    var entry = (SUBJECT_VIDEOS[subject] || {})[topicId];
+    var videos = entry ? (entry.videos || (entry.url ? [entry] : [])) : [];
+    if (!videos.length) return '';
+    return '<div class="vidbox"><b>视频讲解</b>' + videos.map(function (v) {
       return '<p><a href="' + esc(v.url) + '" target="_blank" rel="noopener">'
         + esc(v.video || '在夸克网盘观看') + '</a>'
         + (v.code ? ' · 提取码 <code>' + esc(v.code) + '</code>' : '') + '</p>';
@@ -359,7 +361,9 @@
       + (v.code ? ' · 提取码 <code>' + esc(v.code) + '</code>' : '')
       + (v.video ? '<br><span class="vfile">' + esc(v.video) + '</span>' : '')
       + '</p></div>') : '';
-    if (BOOK.meta.subject === 'english') vidHtml = renderEnglishVideos(topicId);
+    if (BOOK.meta.subject === 'english' || BOOK.meta.subject === 'chinese') {
+      vidHtml = renderSubjectVideos(BOOK.meta.subject, topicId) || vidHtml;
+    }
     var stds = STD[topicId] || [];
     var stdHtml = '<div class="stdbox">'
       + '<b>课标对应（' + esc(stdLabel(BOOK.dir)) + '）</b>'
@@ -411,9 +415,9 @@
       (data.lessons || []).forEach(function (L) { md[L.topicId] = L.markdown || ''; });
       BOOK = { book: book, lessons: b.lessons, md: md, meta: b, dir: (b.path || '').split('/')[1] };
       loadStandards(BOOK.dir, function () { renderList(); });
-      if (b.subject === 'english') {
-        var englishBook = BOOK;
-        loadEnglishVideos(function () { if (BOOK === englishBook && cur) open(cur); });
+      if (b.subject === 'english' || b.subject === 'chinese') {
+        var currentBook = BOOK;
+        loadSubjectVideos(b.subject, function () { if (BOOK === currentBook && cur) open(cur); });
       } else {
         loadVideos(function () { if (cur) open(cur); });
       }
