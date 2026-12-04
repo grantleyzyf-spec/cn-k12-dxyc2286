@@ -275,7 +275,7 @@
   var SUBJECT_VIDEOS = {}, SUBJECT_VIDEO_REQUESTS = {};
   function loadSubjectVideos(subject, then) {
     if (!SUBJECT_VIDEO_REQUESTS[subject]) {
-      var version = subject === 'chinese' ? '?v=hs61' : '?v=1';
+      var version = subject === 'chinese' ? '?v=hs61' : subject === 'math-bsd' ? '?v=bsd1' : '?v=1';
       SUBJECT_VIDEO_REQUESTS[subject] = fetch('../data/' + subject + '/video_links.json' + version).then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return r.json();
@@ -361,7 +361,9 @@
       + (v.code ? ' · 提取码 <code>' + esc(v.code) + '</code>' : '')
       + (v.video ? '<br><span class="vfile">' + esc(v.video) + '</span>' : '')
       + '</p></div>') : '';
-    if (BOOK.meta.subject === 'english' || BOOK.meta.subject === 'chinese') {
+    if (BOOK.dir === 'math-bsd') {
+      vidHtml = renderSubjectVideos(BOOK.dir, topicId) || vidHtml;
+    } else if (BOOK.meta.subject === 'english' || BOOK.meta.subject === 'chinese') {
       vidHtml = renderSubjectVideos(BOOK.meta.subject, topicId) || vidHtml;
     }
     var stds = STD[topicId] || [];
@@ -415,7 +417,10 @@
       (data.lessons || []).forEach(function (L) { md[L.topicId] = L.markdown || ''; });
       BOOK = { book: book, lessons: b.lessons, md: md, meta: b, dir: (b.path || '').split('/')[1] };
       loadStandards(BOOK.dir, function () { renderList(); });
-      if (b.subject === 'english' || b.subject === 'chinese') {
+      if (BOOK.dir === 'math-bsd') {
+        var bsdBook = BOOK;
+        loadSubjectVideos(BOOK.dir, function () { if (BOOK === bsdBook && cur) open(cur); });
+      } else if (b.subject === 'english' || b.subject === 'chinese') {
         var currentBook = BOOK;
         loadSubjectVideos(b.subject, function () { if (BOOK === currentBook && cur) open(cur); });
       } else {
