@@ -1,0 +1,522 @@
+[
+ {
+  "id": "mrb_h001_q1",
+  "topicId": "mrb_h001",
+  "prompt": "A={1,2,3}，B={2,3,4}，求 A∩B 和 A∖B。",
+  "question": "A={1,2,3}，B={2,3,4}，求 A∩B 和 A∖B。",
+  "answer": "{2,3}；{1}",
+  "explanation": "交集只保留两边共同的元素，差集保留在 A 中却不在 B 中的元素。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h002_q1",
+  "topicId": "mrb_h002",
+  "prompt": "在实数中，x>2 是 x²>4 的什么条件？",
+  "question": "在实数中，x>2 是 x²>4 的什么条件？",
+  "answer": "充分不必要",
+  "explanation": "x>2 时平方大于4；取 x=-3，逆向不成立。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h003_q1",
+  "topicId": "mrb_h003",
+  "prompt": "x²-4x+4=0 有几个不同的实根？",
+  "question": "x²-4x+4=0 有几个不同的实根？",
+  "answer": "1个",
+  "explanation": "判别式为0，方程可写为 (x-2)²=0。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h004_q1",
+  "topicId": "mrb_h004",
+  "prompt": "解 x²-x-6<0。",
+  "question": "解 x²-x-6<0。",
+  "answer": "(-2,3)",
+  "explanation": "因式分解为 (x+2)(x-3)，开口向上，乘积在两根之间为负。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h005_q1",
+  "topicId": "mrb_h005",
+  "prompt": "f(x)=x/(1+x²) 是奇函数还是偶函数？",
+  "question": "f(x)=x/(1+x²) 是奇函数还是偶函数？",
+  "answer": "奇函数",
+  "explanation": "定义域为全体实数，分母不变而分子变号，故 f(-x)=-f(x)。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h006_q1",
+  "topicId": "mrb_h006",
+  "prompt": "f(x)=x²-4，求 f(x) 的零点及 f(x)>0 的范围。",
+  "question": "f(x)=x²-4，求 f(x) 的零点及 f(x)>0 的范围。",
+  "answer": "零点为 -2、2；范围为 (-∞,-2)∪(2,+∞)",
+  "explanation": "函数图象在两根外侧位于横轴上方。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h007_q1",
+  "topicId": "mrb_h007",
+  "prompt": "前3千米收费10元，超过部分每千米2元。行驶5千米收费多少？",
+  "question": "前3千米收费10元，超过部分每千米2元。行驶5千米收费多少？",
+  "answer": "14元",
+  "explanation": "超出2千米，费用为10+2×2。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h008_q1",
+  "topicId": "mrb_h008",
+  "prompt": "利润为 P(t)=-2(t-3)²+50，t 为0至5的整数，何时出售最优？",
+  "question": "利润为 P(t)=-2(t-3)²+50，t 为0至5的整数，何时出售最优？",
+  "answer": "第3天",
+  "explanation": "平方项非负，t=3 在可行集合内且使其为0。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h009_q1",
+  "topicId": "mrb_h009",
+  "prompt": "比较 (1/3)² 与 (1/3)⁵。",
+  "question": "比较 (1/3)² 与 (1/3)⁵。",
+  "answer": "(1/3)²>(1/3)⁵",
+  "explanation": "底数在0与1之间，指数函数递减。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h010_q1",
+  "topicId": "mrb_h010",
+  "prompt": "求 log₂8+log₂(1/4)。",
+  "question": "求 log₂8+log₂(1/4)。",
+  "answer": "1",
+  "explanation": "两项分别为3和-2。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h011_q1",
+  "topicId": "mrb_h011",
+  "prompt": "若 3ˣ=7，用对数表示 x。",
+  "question": "若 3ˣ=7，用对数表示 x。",
+  "answer": "log₃7",
+  "explanation": "底为3，真数为7，满足对数定义。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h012_q1",
+  "topicId": "mrb_h012",
+  "prompt": "f(x)=√x 在哪里有定义，并且是否递增？",
+  "question": "f(x)=√x 在哪里有定义，并且是否递增？",
+  "answer": "[0,+∞)，严格递增",
+  "explanation": "实平方根要求 x≥0；平方根保序。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h013_q1",
+  "topicId": "mrb_h013",
+  "prompt": "比较 x=4、x=5 时 2ˣ 和 x²。",
+  "question": "比较 x=4、x=5 时 2ˣ 和 x²。",
+  "answer": "x=4时相等；x=5时 2ˣ 较大",
+  "explanation": "比较16和16，再比较32和25；这两点本身不能证明所有更大 x 的大小。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h014_q1",
+  "topicId": "mrb_h014",
+  "prompt": "一种物品起价100元，每年贬值10%，两年后价值多少？",
+  "question": "一种物品起价100元，每年贬值10%，两年后价值多少？",
+  "answer": "81元",
+  "explanation": "每年乘以0.9，两年是100×0.9²。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h015_q1",
+  "topicId": "mrb_h015",
+  "prompt": "数据10、15、22.5 比较符合固定增量还是固定倍率？",
+  "question": "数据10、15、22.5 比较符合固定增量还是固定倍率？",
+  "answer": "固定倍率1.5",
+  "explanation": "相邻差为5和7.5，相邻比均为1.5。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h016_q1",
+  "topicId": "mrb_h016",
+  "prompt": "两层分别有60人、40人，按比例抽20人，各抽多少？",
+  "question": "两层分别有60人、40人，按比例抽20人，各抽多少？",
+  "answer": "12人、8人",
+  "explanation": "分别以0.6和0.4乘以20。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h017_q1",
+  "topicId": "mrb_h017",
+  "prompt": "编号从1到 N，抽得4、8、12。能否断定 N=12？",
+  "question": "编号从1到 N，抽得4、8、12。能否断定 N=12？",
+  "answer": "不能，只能由此得出 N≥12",
+  "explanation": "抽中的最大编号是总体规模的下界，未抽到更大号不等于不存在。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h018_q1",
+  "topicId": "mrb_h018",
+  "prompt": "公平六面骰掷一次，点数大于4的概率是多少？",
+  "question": "公平六面骰掷一次，点数大于4的概率是多少？",
+  "answer": "1/3",
+  "explanation": "6个等可能结果中有5、6两个有利结果。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h019_q1",
+  "topicId": "mrb_h019",
+  "prompt": "200次试验出现事件54次，频率是多少？",
+  "question": "200次试验出现事件54次，频率是多少？",
+  "answer": "0.27",
+  "explanation": "54÷200=0.27，这是样本频率。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h020_q1",
+  "topicId": "mrb_h020",
+  "prompt": "a=(1,2)，b=(3,-1)，求2a-b。",
+  "question": "a=(1,2)，b=(3,-1)，求2a-b。",
+  "answer": "(-1,5)",
+  "explanation": "2a=(2,4)，对应分量分别相减。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h021_q1",
+  "topicId": "mrb_h021",
+  "prompt": "以 e₁=(1,1)、e₂=(1,-1) 为基，表示 v=(4,2)。",
+  "question": "以 e₁=(1,1)、e₂=(1,-1) 为基，表示 v=(4,2)。",
+  "answer": "v=3e₁+e₂",
+  "explanation": "由 α+β=4、α-β=2 得 α=3、β=1。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h022_q1",
+  "topicId": "mrb_h022",
+  "prompt": "A=(1,-2)，B=(5,4)，求中点坐标。",
+  "question": "A=(1,-2)，B=(5,4)，求中点坐标。",
+  "answer": "(3,1)",
+  "explanation": "分别平均横坐标和纵坐标。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h023_q1",
+  "topicId": "mrb_h023",
+  "prompt": "将150°化为弧度。",
+  "question": "将150°化为弧度。",
+  "answer": "5π/6",
+  "explanation": "150×π/180=5π/6。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h024_q1",
+  "topicId": "mrb_h024",
+  "prompt": "求 sin(5π/6) 和 cos(5π/6)。",
+  "question": "求 sin(5π/6) 和 cos(5π/6)。",
+  "answer": "1/2，-√3/2",
+  "explanation": "参考角是π/6；第二象限纵坐标为正、横坐标为负。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h025_q1",
+  "topicId": "mrb_h025",
+  "prompt": "求 y=2sin(3x+π/4) 的最小正周期。",
+  "question": "求 y=2sin(3x+π/4) 的最小正周期。",
+  "answer": "2π/3",
+  "explanation": "让括号内角度增加2π，参数3把横向周期压缩为三分之一。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h026_q1",
+  "topicId": "mrb_h026",
+  "prompt": "水位最高8米、最低2米，周期12小时，t=0 时达最高。写一式。",
+  "question": "水位最高8米、最低2米，周期12小时，t=0 时达最高。写一式。",
+  "answer": "h(t)=5+3cos(πt/6)",
+  "explanation": "中线5、振幅3，余弦起点取峰值。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h027_q1",
+  "topicId": "mrb_h027",
+  "prompt": "a=(2,1)，b=(1,-2)，二者是否垂直？",
+  "question": "a=(2,1)，b=(1,-2)，二者是否垂直？",
+  "answer": "垂直",
+  "explanation": "两个向量均非零，2×1+1×(-2)=0。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h028_q1",
+  "topicId": "mrb_h028",
+  "prompt": "求 sin75°。",
+  "question": "求 sin75°。",
+  "answer": "(√6+√2)/4",
+  "explanation": "把75°拆成45°+30°，按正弦和角公式计算。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h029_q1",
+  "topicId": "mrb_h029",
+  "prompt": "a=(1,2,2)，b=(2,0,-1)，求 a·b。",
+  "question": "a=(1,2,2)，b=(2,0,-1)，求 a·b。",
+  "answer": "0",
+  "explanation": "1×2+2×0+2×(-1)=0。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h030_q1",
+  "topicId": "mrb_h030",
+  "prompt": "求点 (1,2,3) 到平面 z=1 的距离。",
+  "question": "求点 (1,2,3) 到平面 z=1 的距离。",
+  "answer": "2",
+  "explanation": "平面的单位法向量可取 (0,0,1)，只比较 z 坐标差。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h031_q1",
+  "topicId": "mrb_h031",
+  "prompt": "A=(-1,0)，B=(3,0)，求中垂线方程。",
+  "question": "A=(-1,0)，B=(3,0)，求中垂线方程。",
+  "answer": "x=1",
+  "explanation": "中点为 (1,0)，AB 水平，中垂线竖直。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h032_q1",
+  "topicId": "mrb_h032",
+  "prompt": "过 (2,1)、(2,5) 的直线方程是什么？",
+  "question": "过 (2,1)、(2,5) 的直线方程是什么？",
+  "answer": "x=2",
+  "explanation": "两个点横坐标相同，直线斜率不存在。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h033_q1",
+  "topicId": "mrb_h033",
+  "prompt": "x²+y²-4x+6y-12=0 的圆心和半径是什么？",
+  "question": "x²+y²-4x+6y-12=0 的圆心和半径是什么？",
+  "answer": "(2,-3)，5",
+  "explanation": "配方得 (x-2)²+(y+3)²=25。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h034_q1",
+  "topicId": "mrb_h034",
+  "prompt": "到 (2,0) 和 (-2,0) 等距的点的轨迹是什么？",
+  "question": "到 (2,0) 和 (-2,0) 等距的点的轨迹是什么？",
+  "answer": "y轴",
+  "explanation": "两段距离平方相等得 x=0；反过来 y 轴上的点都等距。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h035_q1",
+  "topicId": "mrb_h035",
+  "prompt": "求 x²/25+y²/9=1 的焦点。",
+  "question": "求 x²/25+y²/9=1 的焦点。",
+  "answer": "(-4,0)、(4,0)",
+  "explanation": "长轴沿 x 轴，c=√(25-9)=4。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h036_q1",
+  "topicId": "mrb_h036",
+  "prompt": "求 x²/9-y²/4=1 的渐近线。",
+  "question": "求 x²/9-y²/4=1 的渐近线。",
+  "answer": "y=±2x/3",
+  "explanation": "把二次齐次部分置为0，实际斜率为 ±b/a。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h037_q1",
+  "topicId": "mrb_h037",
+  "prompt": "求 y²=8x 的焦点及准线。",
+  "question": "求 y²=8x 的焦点及准线。",
+  "answer": "(2,0)，x=-2",
+  "explanation": "比较 y²=4ax 得 a=2。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h038_q1",
+  "topicId": "mrb_h038",
+  "prompt": "y=1 和抛物线 y²=4x 有几个交点？",
+  "question": "y=1 和抛物线 y²=4x 有几个交点？",
+  "answer": "一个，(1/4,1)",
+  "explanation": "代入得到关于 x 的一次方程，不能套二次判别式。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h039_q1",
+  "topicId": "mrb_h039",
+  "prompt": "从5人中选2人担任不同的两个岗位，有多少种方案？",
+  "question": "从5人中选2人担任不同的两个岗位，有多少种方案？",
+  "answer": "20种",
+  "explanation": "岗位有区别，依次选5种和4种，不能只算组合。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h040_q1",
+  "topicId": "mrb_h040",
+  "prompt": "忽略闰日，3人至少两人同生日的概率如何表示？",
+  "question": "忽略闰日，3人至少两人同生日的概率如何表示？",
+  "answer": "1-(364/365)(363/365)",
+  "explanation": "先算3人生日互异，再取补事件。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h041_q1",
+  "topicId": "mrb_h041",
+  "prompt": "求 (1+2x)⁴ 中 x² 的系数。",
+  "question": "求 (1+2x)⁴ 中 x² 的系数。",
+  "answer": "24",
+  "explanation": "从4个因子选2个取 2x，所以系数 C(4,2)×2²=24。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h042_q1",
+  "topicId": "mrb_h042",
+  "prompt": "P(B)=0.5，P(A∩B)=0.2，P(A)=0.4，A与B独立吗？",
+  "question": "P(B)=0.5，P(A∩B)=0.2，P(A)=0.4，A与B独立吗？",
+  "answer": "独立",
+  "explanation": "P(A 在 B 条件下发生)=0.4，与 P(A) 一致。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h043_q1",
+  "topicId": "mrb_h043",
+  "prompt": "X 取0、2，概率分别为0.25、0.75，E(X) 是多少？",
+  "question": "X 取0、2，概率分别为0.25、0.75，E(X) 是多少？",
+  "answer": "1.5",
+  "explanation": "期望为0×0.25+2×0.75。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h044_q1",
+  "topicId": "mrb_h044",
+  "prompt": "回归式 ŷ=3+2x 中斜率2表示什么？",
+  "question": "回归式 ŷ=3+2x 中斜率2表示什么？",
+  "answer": "x每增加1单位，预测 y 增加2单位",
+  "explanation": "这是模型的预测增量，本身不能证明因果关系。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h045_q1",
+  "topicId": "mrb_h045",
+  "prompt": "a₁=2，aₙ₊₁=2aₙ-1，求 a₃。",
+  "question": "a₁=2，aₙ₊₁=2aₙ-1，求 a₃。",
+  "answer": "5",
+  "explanation": "先求 a₂=3，再求 a₃=5。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h046_q1",
+  "topicId": "mrb_h046",
+  "prompt": "首项3、公差2，求前5项和。",
+  "question": "首项3、公差2，求前5项和。",
+  "answer": "35",
+  "explanation": "第5项是11，S₅=5(3+11)/2。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h047_q1",
+  "topicId": "mrb_h047",
+  "prompt": "首项2、公比3，求前4项和。",
+  "question": "首项2、公比3，求前4项和。",
+  "answer": "80",
+  "explanation": "直接相加2+6+18+54得80。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h048_q1",
+  "topicId": "mrb_h048",
+  "prompt": "首月产量100件，每月增产10%，第三月理论产量是多少？",
+  "question": "首月产量100件，每月增产10%，第三月理论产量是多少？",
+  "answer": "121件",
+  "explanation": "第三月比首月经过两次增长，100×1.1²=121。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h049_q1",
+  "topicId": "mrb_h049",
+  "prompt": "求 y=x² 在 x=2 处的切线方程。",
+  "question": "求 y=x² 在 x=2 处的切线方程。",
+  "answer": "y=4x-4",
+  "explanation": "切点 (2,4)，导数在 x=2 处为4。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h050_q1",
+  "topicId": "mrb_h050",
+  "prompt": "f(x)=x³-3x 的两个极值点横坐标分别是什么？",
+  "question": "f(x)=x³-3x 的两个极值点横坐标分别是什么？",
+  "answer": "x=-1 为极大值点，x=1 为极小值点",
+  "explanation": "f′(x)=3(x²-1)，符号依次为正、负、正。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h051_q1",
+  "topicId": "mrb_h051",
+  "prompt": "长方形周长20，如何取边使面积最大？",
+  "question": "长方形周长20，如何取边使面积最大？",
+  "answer": "两边均为5，面积25",
+  "explanation": "面积 A(x)=x(10-x)，A′(x)=10-2x，x=5 达最大值。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ },
+ {
+  "id": "mrb_h052_q1",
+  "topicId": "mrb_h052",
+  "prompt": "某拟合模型在60千克处导数为-0.4次/分/千克，它说明什么？",
+  "question": "某拟合模型在60千克处导数为-0.4次/分/千克，它说明什么？",
+  "answer": "模型预测在60千克附近体重每增加1千克，脉搏率约下降0.4次/分",
+  "explanation": "导数描述局部拟合趋势，不能由此推出增重会导致脉搏下降。",
+  "type": "short-answer",
+  "difficulty": "standard"
+ }
+]
